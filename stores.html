@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stores - Pine City Mall</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stores.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="header">
+        <div class="header-content">
+            <h1>PINE CITY MALL</h1>
+            <p class="tagline">Your Premier Shopping Destination</p>
+        </div>
+    </div>
+
+    <nav id="tabs-top">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="map.html">MAP</a>
+        <a href="stores.html" class="active">STORES</a>
+        <a href="movies.html">MOVIES</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div id="main">
+        <div class="section-header">
+            <h2>Our Stores</h2>
+            <p class="subtitle">Discover all the amazing shops at Pine City Mall</p>
+        </div>
+
+        <!-- Search & Filter -->
+        <div class="store-controls">
+            <input type="text" id="searchInput" class="search-input" placeholder="🔍  Search stores..." onkeyup="filterStores()"/>
+            <div class="category-filters">
+                <button class="filter-btn active" onclick="filterCategory(this, 'all')">All</button>
+                <button class="filter-btn" onclick="filterCategory(this, 'fashion')">👗 Fashion</button>
+                <button class="filter-btn" onclick="filterCategory(this, 'food')">🍽️ Food & Dining</button>
+                <button class="filter-btn" onclick="filterCategory(this, 'electronics')">💻 Electronics</button>
+                <button class="filter-btn" onclick="filterCategory(this, 'grocery')">🛒 Grocery</button>
+                <button class="filter-btn" onclick="filterCategory(this, 'lifestyle')">🏠 Lifestyle</button>
+            </div>
+        </div>
+
+        <!-- Stores Grid -->
+        <div class="stores-grid" id="storesGrid">
+
+            <div class="store-card" data-category="fashion" data-name="zara">
+                <div class="store-logo-box">
+                    <img src="images/zara-logo.jpg" alt="Zara"/>
+                </div>
+                <div class="store-info">
+                    <div class="store-header">
+                        <h3>Zara</h3>
+                        <span class="store-floor">Ground Floor</span>
+                    </div>
+                    <span class="store-tag fashion">Fashion</span>
+                    <p>International fashion brand offering stylish clothing, accessories, and footwear for men, women and kids.</p>
+                    <div class="store-hours">⏰ Mon–Sat: 9AM–8PM &nbsp;|&nbsp; Sun: 10AM–6PM</div>
+                </div>
+            </div>
+
+            <div class="store-card" data-category="fashion" data-name="h&m">
+                <div class="store-logo-box">
+                    <img src="images/h&m-logo.jpg" alt="H&M"/>
+                </div>
+                <div class="store-info">
+                    <div class="store-header">
+                        <h3>H&M</h3>
+                        <span class="store-floor">First Floor</span>
+                    </div>
+                    <span class="store-tag fashion">Fashion</span>
+                    <p>Trendy and affordable clothing for the whole family. Great seasonal deals and latest style collections.</p>
+                    <div class="store-hours">⏰ Mon–Sat: 9AM–8PM &nbsp;|&nbsp; Sun: 10AM–6PM</div>
+                </div>
+            </div>
+
+            <div class="store-card" data-category="fashion" data-name="woolworths">
+                <div class="store-logo-box">
+                    <img src="images/Woolworths-logo.jpg" alt="Woolworths"/>
+                </div>
+                <div class="store-info">
+                    <div class="store-header">
+                        <h3>Woolworths</h3>
+                        <span class="store-floor">Ground Floor</span>
+                    </div>
+                    <span class="store-tag lifestyle">Lifestyle</span>
+                    <p>Premium quality clothing, fresh food, and home essentials. Trusted South African brand since 1931.</p>
+                    <div class="store-hours">⏰ Mon–Sat: 9AM–8PM &nbsp;|&nbsp; Sun: 10AM–6PM</div>
+                </div>
+            </div>
+
+            <div class="store-card" data-category="electronics" data-name="game">
+                <div class="store-logo-box">
+                    <img src="images/game-logo1.jpg" alt="Game"/>
+                </div>
+                <div class="store-info">
+                    <div class="store-header">
+                        <h3>Game</h3>
+                        <span class="store-floor">First Floor</span>
+                    </div>
+                    <span class="store-tag electronics">Electronics</span>
+                    <p>South Africa's favourite electronics and gaming store. Consoles, appliances, TVs and much more.</p>
+                    <div class="store-hours">⏰ Mon–Sat: 9AM–8PM &nbsp;|&nbsp; Sun: 10AM–6PM</div>
+                </div>
+            </div>
+
+            <div class="store-card" data-category="grocery" data-name="checkers">
+                <div class="store-logo-box">
+                    <img src="images/checkers-logo.jpg" alt="Checkers"/>
+                </div>
+                <div class="store-info">
+                    <div class="store-header">
+                        <h3>Checkers</h3>
+                        <span class="store-floor">Ground Floor</span>
+                    </div>
+                    <span class="store-tag grocery">Grocery</span>
+                    <p>Fresh groceries, household essentials, and weekly specials. Everything you need under one roof.</p>
+                    <div class="store-hours">⏰ Mon–Sun: 8AM–9PM</div>
+                </div>
+            </div>
+
+            <div class="store-card" data-category="food" data-name="mugg and bean">
+                <div class="store-logo-box">
+                    <img src="images/mugg&bean-logo.png" alt="Mugg & Bean"/>
+                </div>
+                <div class="store-info">
+                    <div class="store-header">
+                        <h3>Mugg & Bean</h3>
+                        <span class="store-floor">Food Court</span>
+                    </div>
+                    <span class="store-tag food">Food & Dining</span>
+                    <p>Premium coffee and delicious meals in a relaxed setting. Famous for their generous portions and great brews.</p>
+                    <div class="store-hours">⏰ Mon–Sun: 8AM–9PM</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- No results message -->
+        <div class="no-results" id="noResults" style="display:none;">
+            <p>😕 No stores found. Try a different search or category.</p>
+        </div>
+    </div>
+
+    <footer id="tabs-bottom">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-btn facebook"><span class="icon">f</span> FACEBOOK</a>
+                <a href="#" class="social-btn whatsapp"><span class="icon">w</span> WHATSAPP</a>
+                <a href="#" class="social-btn twitter"><span class="icon">t</span> TWITTER</a>
+            </div>
+            <p class="copyright">© 2024 Pine City Mall. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let activeCategory = 'all';
+
+        function filterStores() {
+            const search = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.store-card');
+            let visible = 0;
+            cards.forEach(card => {
+                const name = card.dataset.name.toLowerCase();
+                const cat = card.dataset.category;
+                const matchSearch = name.includes(search);
+                const matchCat = activeCategory === 'all' || cat === activeCategory;
+                if (matchSearch && matchCat) {
+                    card.style.display = '';
+                    visible++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            document.getElementById('noResults').style.display = visible === 0 ? 'block' : 'none';
+        }
+
+        function filterCategory(btn, category) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            activeCategory = category;
+            filterStores();
+        }
+    </script>
+
+</body>
+</html>

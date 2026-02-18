@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pine City Mall</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="header">
+        <div class="header-content">
+            <h1>PINE CITY MALL</h1>
+            <p class="tagline">Your Premier Shopping Destination</p>
+        </div>
+    </div>
+
+    <nav id="tabs-top">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="map.html">MAP</a>
+        <a href="stores.html">STORES</a>
+        <a href="movies.html">MOVIES</a>
+        <a href="contact.html" class="active">CONTACT</a>
+    </nav>
+
+    <div id="main">
+        <div class="section-header">
+            <h2>Contact Us</h2>
+            <p class="subtitle">We'd love to hear from you. Get in touch with us!</p>
+        </div>
+
+        <div class="contact-layout">
+
+            <!-- Contact Form -->
+            <div class="contact-form-section">
+                <h3>Send us a Message</h3>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Your full name" />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="your@email.com" />
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject">
+                        <option value="">Select a subject</option>
+                        <option>General Enquiry</option>
+                        <option>Store Information</option>
+                        <option>Lost & Found</option>
+                        <option>Leasing & Business</option>
+                        <option>Complaint</option>
+                        <option>Compliment</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                </div>
+                <button class="submit-btn" onclick="submitForm()">Send Message →</button>
+                <div class="form-success" id="formSuccess">
+                    ✅ Thank you! Your message has been sent. We'll get back to you shortly.
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-info-section">
+                <h3>Get in Touch</h3>
+
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Pine City Mall, 1 Pine Street<br>Pine City, 1234<br>South Africa</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+27 11 000 1234</p>
+                        <p class="info-note">Mon–Fri: 8AM – 6PM</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📧</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@pinecitymall.co.za</p>
+                        <p class="info-note">We reply within 24 hours</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">⏰</div>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Mon–Thu: 9AM – 8PM</p>
+                        <p>Fri–Sat: 9AM – 9PM</p>
+                        <p>Sunday: 10AM – 6PM</p>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-contact">
+                    <h4>Follow Us</h4>
+                    <div class="social-row">
+                        <a href="#" class="social-contact-btn">📘 Facebook</a>
+                        <a href="#" class="social-contact-btn">💬 WhatsApp</a>
+                        <a href="#" class="social-contact-btn">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="tabs-bottom">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-btn facebook"><span class="icon">f</span> FACEBOOK</a>
+                <a href="#" class="social-btn whatsapp"><span class="icon">w</span> WHATSAPP</a>
+                <a href="#" class="social-btn twitter"><span class="icon">t</span> TWITTER</a>
+            </div>
+            <p class="copyright">© 2024 Pine City Mall. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function submitForm() {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            if (!name || !email || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            document.getElementById('formSuccess').style.display = 'block';
+            document.getElementById('name').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('subject').value = '';
+            document.getElementById('message').value = '';
+        }
+    </script>
+
+</body>
+</html>

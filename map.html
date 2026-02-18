@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mall Map - Pine City Mall</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="map.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="header">
+        <div class="header-content">
+            <h1>PINE CITY MALL</h1>
+            <p class="tagline">Your Premier Shopping Destination</p>
+        </div>
+    </div>
+
+    <nav id="tabs-top">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="map.html" class="active">MAP</a>
+        <a href="stores.html">STORES</a>
+        <a href="movies.html">MOVIES</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div id="main">
+        <div class="section-header">
+            <h2>Mall Map</h2>
+            <p class="subtitle">Find your favourite stores and facilities</p>
+        </div>
+
+        <!-- Floor Selector -->
+        <div class="floor-selector">
+            <button class="floor-btn active" onclick="showFloor(this, 'ground')">Ground Floor</button>
+            <button class="floor-btn" onclick="showFloor(this, 'first')">First Floor</button>
+            <button class="floor-btn" onclick="showFloor(this, 'second')">Second Floor</button>
+        </div>
+
+        <!-- Map Display -->
+        <div class="map-container">
+            <div class="map-floor active" id="floor-ground">
+                <img src="images/mall-map3.png" alt="Pine City Mall Ground Floor Map"/>
+                <p class="map-note">📍 You can replace this image with your actual floor map</p>
+            </div>
+            <div class="map-floor" id="floor-first">
+                <img src="images/mall-map3.png" alt="Pine City Mall First Floor Map"/>
+                <p class="map-note">📍 You can replace this image with your actual floor map</p>
+            </div>
+            <div class="map-floor" id="floor-second">
+                <img src="images/mall-map3.png" alt="Pine City Mall Second Floor Map"/>
+                <p class="map-note">📍 You can replace this image with your actual floor map</p>
+            </div>
+        </div>
+
+        <!-- Map Legend -->
+        <div class="legend-section">
+            <h3>Map Legend</h3>
+            <div class="legend-grid">
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#2563eb;">🛍️</span>
+                    <span>Retail Stores</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#16a34a;">🍽️</span>
+                    <span>Restaurants & Dining</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#dc2626;">🎬</span>
+                    <span>Cinema</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#9333ea;">🏧</span>
+                    <span>ATM / Banking</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#ea580c;">🅿️</span>
+                    <span>Parking</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#0891b2;">🚻</span>
+                    <span>Restrooms</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#65a30d;">ℹ️</span>
+                    <span>Information Desk</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="background:#475569;">🚗</span>
+                    <span>Entrances / Exits</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="tabs-bottom">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-btn facebook"><span class="icon">f</span> FACEBOOK</a>
+                <a href="#" class="social-btn whatsapp"><span class="icon">w</span> WHATSAPP</a>
+                <a href="#" class="social-btn twitter"><span class="icon">t</span> TWITTER</a>
+            </div>
+            <p class="copyright">© 2024 Pine City Mall. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function showFloor(btn, floorId) {
+            document.querySelectorAll('.floor-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.map-floor').forEach(f => f.classList.remove('active'));
+            btn.classList.add('active');
+            document.getElementById('floor-' + floorId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
